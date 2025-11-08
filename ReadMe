@@ -1,3 +1,5 @@
+# 2025
+
 Limit test εργασιας:
 -max μηκος link για source ή target = si_SIZE (με define στο sync_info). Αυτο γεινετε προκειμενου να μην χρειαζετε να κανω σινεχεια malloc και free. 
 -Οταν παμε να διμιουργισουμε, να διαγραψουμε,modified αυστηρα μεσω του temrinal (rm,toutch και ενοειτε με echo "message" > (or >>) some file). 
